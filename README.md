@@ -3,7 +3,7 @@
 Página de links da bio do Instagram da Blooming (no lugar do Linktree). Publicada pelo GitHub Pages a partir do main.
 
 - `index.html`: a página inteira (estilo e script dentro).
-- `topo.jpg`: foto do topo (F0046_preparo-v60-blooming.jpg, recortada; escolhida pelo Adriano em 10/12).
+- `topo.jpg`: foto do topo (F0043_preparo-moagem-graos.jpg, recortada; escolhida pelo Adriano em 10/12).
 - `logo-blooming.png`: logo branco oficial (cópia do blooming-criativo, 05-motor/fabrica/insumos/logo/horizontal-branco.png).
 - `spotify/`: endereço curto links.bloomingclub.com.br/spotify, que leva à playlist (para impresso, com o QR). Trocar a playlist: mudar o link nas três linhas do arquivo.
 - `CNAME`: endereço links.bloomingclub.com.br.
