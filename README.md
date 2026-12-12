@@ -10,6 +10,6 @@ Página de links da bio do Instagram da Blooming (no lugar do Linktree). Publica
 
 Medição: links do site com utm_source=instagram, utm_medium=bio, utm_campaign=organico, utm_content=links-<botão>. Pixel_Blooming só no endereço oficial (PageView e Contact no clique do WhatsApp).
 
-Botão "Presentes de fim de ano": tirar em janeiro (marcado com comentário no index.html).
+Botão "Presentes de fim de ano": desde 12/12 abre o WhatsApp com mensagem pronta (a página antiga dos kits saiu do ar); quando a loja de kits abrir, passa a apontar para https://kits.bloomingclub.com.br/. Tirar em janeiro (marcado com comentário no index.html).
 
 Voltar atrás: cada mudança é um commit; para desfazer, reverter o commit no GitHub. Para sair do ar, desligar o Pages em Settings > Pages ou voltar a bio para o Linktree.
